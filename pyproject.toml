@@ -1,0 +1,25 @@
+[project]
+name = "stitching-gui-qt"
+version = "0.0.1"
+description = "a Qt GUI for the Stitching library"
+
+requires-python = ">=3.11"
+
+dependencies = [
+  "pyside6",
+  "numpy",
+  "pillow",
+  "opencv-python",
+  "stitching",
+]
+
+[project.optional-dependencies]
+dev = [
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+stitching-gui-qt = "stitching_gui_qt:main"
